@@ -4,6 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-easy--agent--filesystem-blue)](https://github.com/hezi-ywt/easy-agent-filesystem)
 
 ## ✨ 为什么选择我们？
 
